@@ -1,208 +1,32 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f3e9"><title>你是哪种养花人？｜小水的园艺实验室</title><style>
 :root{--paper:#f5f3e9;--ink:#263b2e;--muted:#67746a;--line:#d9dfd2;--green:#315b42;--card:#fffef9}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}main{max-width:540px;margin:auto;padding:24px 20px 36px}header{display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:1.4px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:15px}header b{color:var(--green)}.screen[hidden]{display:none!important}.screen{padding-top:28px}h1,h2,h3,p{margin-top:0}h1,h2{font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif;letter-spacing:-.6px;line-height:1.25}h1{font-size:44px;font-weight:700;margin:8px 0 16px}h2{font-size:28px;margin:16px 0 20px}h3{font-size:17px;margin-bottom:6px}.tag{font-size:12px;letter-spacing:2px;color:var(--muted);font-weight:600}.intro{color:var(--muted);font-size:15px}.hero{background:#e5eadc;border:1px solid #d6ddce;border-radius:24px;min-height:180px;margin:24px 0;display:flex;align-items:center;justify-content:center;overflow:hidden}.hero svg{width:220px;height:185px}.primary,.secondary{width:100%;border-radius:14px;padding:15px 18px;font-size:16px;font-weight:650;font-family:inherit;cursor:pointer}.primary{background:var(--green);color:white;border:1px solid var(--green)}.secondary{background:transparent;color:var(--green);border:1px solid #b7c5b5}.primary:disabled{opacity:.42;cursor:default}.primary:active,.secondary:active{transform:scale(.99)}.note{font-size:12px;color:var(--muted);text-align:center;margin:12px 0}.progress{height:5px;background:#dce2d6;border-radius:8px;overflow:hidden;margin:12px 0 20px}.fill{height:100%;background:var(--green);transition:width .2s}.option{display:flex;align-items:flex-start;gap:12px;border:1px solid var(--line);background:var(--card);width:100%;padding:15px 14px;border-radius:13px;text-align:left;color:var(--ink);font-size:15px;line-height:1.55;margin:9px 0;font-family:inherit;cursor:pointer}.option strong{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#edf0e7;flex:0 0 25px;font-size:12px}.option[aria-pressed=true]{border:2px solid var(--green);padding:14px 13px;background:#e7eddf}.option[aria-pressed=true] strong{background:var(--green);color:white}.actions{display:flex;gap:10px;margin-top:20px}.actions .secondary{width:32%}.actions .primary{flex:1}.card{border:1px solid #c8d3c0;background:var(--card);border-radius:22px;padding:24px 22px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--accent,#315b42)}.result-icon{width:88px;height:88px;background:#e7eddf;border-radius:50%;display:grid;place-items:center;font-size:42px;margin:18px auto 12px}.result-title{text-align:center;font-size:36px;margin:8px 0}.result-sub{text-align:center;color:var(--muted);font-size:14px;margin-bottom:20px}.quote{background:#f0f2e8;border-radius:12px;padding:14px;font-family:"Songti SC",STSong,serif;font-size:19px;text-align:center;margin:16px 0}.card p{font-size:15px}.fine{font-size:12px!important;color:var(--muted)}.section{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}.scoreline{display:grid;grid-template-columns:86px 1fr 22px;gap:9px;align-items:center;font-size:12px;color:var(--muted);margin:8px 0}.bar{height:7px;border-radius:5px;background:#e4e9df;overflow:hidden}.bar span{display:block;height:100%;background:var(--green);border-radius:5px}.footer{font-size:11px;letter-spacing:1px;color:var(--muted);text-align:center;margin-top:22px}.status{font-size:13px;text-align:center;color:var(--muted);min-height:23px}button:focus-visible{outline:3px solid #9ab48c;outline-offset:3px}@media(prefers-reduced-motion:reduce){*{transition:none!important}}@media(max-width:360px){main{padding:18px 14px}h1{font-size:38px}.option{font-size:14px}.card{padding:20px 15px}}
-</style></head><body><main><header><b>种花小水 · 园艺实验室</b><span>实验 No. 01 · V2</span></header>
-<section id="start" class="screen"><div class="tag">一场关于植物的小小自我观察</div><h1>你是哪种<br>养花人？</h1><p class="intro">有人把阳台当实验室，有人把花当祖宗，也有人买盆的速度比花长根还快。你的植物眼里，你究竟是哪一种主人？</p><div class="hero" aria-hidden="true"><svg viewBox="0 0 220 185" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="112" cy="88" r="69" fill="#f2f3e9"/><path d="M110 139V49M110 98C90 87 81 68 71 53M110 114C135 104 148 82 156 65M110 78C126 63 133 43 135 29" stroke="#315b42" stroke-width="2.5" stroke-linecap="round"/><path d="M72 54C46 54 37 28 39 18C66 16 86 30 72 54Z" fill="#8ca88a"/><path d="M135 30C127 6 148 0 164 4C165 23 153 36 135 30Z" fill="#668b70"/><path d="M156 66C153 43 174 34 190 38C189 57 175 72 156 66Z" fill="#a2b697"/><path d="M110 51C89 40 93 16 106 7C120 23 127 37 110 51Z" fill="#638568"/><path d="M83 137H139L131 175H91L83 137Z" fill="#bd8c6d" stroke="#795b48" stroke-width="1.5"/><rect x="79" y="129" width="64" height="11" rx="3" fill="#d2a285" stroke="#795b48" stroke-width="1.5"/><path d="M21 171H199" stroke="#b5c4af" stroke-width="1.5"/><path d="M36 96l5 6m-5 0 5-6m143 21 5 6m-5 0 5-6" stroke="#8ca88a" stroke-width="2" stroke-linecap="round"/></svg></div><button class="primary" id="begin">看看我是哪一派</button><p class="note">10 个生活情境 · 约 1 分钟 · 无需登录</p><p class="note">趣味测试，不是心理测评或科学养护诊断。</p></section>
-<section id="quiz" class="screen" hidden><div class="tag" id="counter"></div><div class="progress" role="progressbar" aria-label="答题进度" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><div class="fill" id="fill"></div></div><h2 id="question" tabindex="-1"></h2><div id="options"></div><div class="actions"><button class="secondary" id="back">上一题</button><button class="primary" id="next" disabled>下一题</button></div><p class="note">选更像平时自己的那一个；两项差不多就选第三项。</p></section>
-<section id="result" class="screen" hidden><div class="tag">你的养花人格报告</div><article class="card" id="card"><div class="result-icon" id="icon" aria-hidden="true"></div><div class="result-sub">小水的园艺实验室 · 趣味人格</div><h2 class="result-title" id="type"></h2><p class="result-sub" id="subtitle"></p><div class="quote" id="quote"></div><p id="description"></p><div class="section"><h3>植物可能想对你说</h3><p id="plant"></p></div><div class="section"><h3>给你的养花小提示</h3><p id="tip"></p></div><div class="section"><h3>你的五种养花倾向</h3><div id="scores"></div><p class="fine">每种倾向有4次比较机会，数字是被选次数，不是百分比。中立选择不计分；并列保留混合结果。</p></div><div class="footer">种花小水 · 每一种养花方式都有自己的故事</div></article><div class="actions"><button class="secondary" id="restart">再测一次</button><button class="primary" id="copy">复制我的结果</button></div><p class="status" id="status" role="status"></p><p class="note">也可以截图保存你的结果卡。答案仅保存在当前页面内，不会上传。</p></section></main>
+.skip{display:block;margin:12px auto 0;border:0;background:transparent;color:var(--muted);font:inherit;font-size:13px;padding:10px;cursor:pointer}.result-title{font-size:32px}.scoreline{grid-template-columns:92px 1fr 22px}.option{min-height:52px}.tie-note{font-size:14px;color:var(--muted)} </style></head><body><main><header><b>种花小水 · 园艺实验室</b><span>实验 No. 01 · V3</span></header>
+<section id="start" class="screen"><div class="tag">一场关于植物的小小自我观察</div><h1>你是哪种<br>养花人？</h1><p class="intro">有人把阳台当实验室，有人把花当祖宗，也有人买盆的速度比花长根还快。你的植物眼里，你究竟是哪一种主人？</p><div class="hero" aria-hidden="true"><svg viewBox="0 0 220 185" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="112" cy="88" r="69" fill="#f2f3e9"/><path d="M110 139V49M110 98C90 87 81 68 71 53M110 114C135 104 148 82 156 65M110 78C126 63 133 43 135 29" stroke="#315b42" stroke-width="2.5" stroke-linecap="round"/><path d="M72 54C46 54 37 28 39 18C66 16 86 30 72 54Z" fill="#8ca88a"/><path d="M135 30C127 6 148 0 164 4C165 23 153 36 135 30Z" fill="#668b70"/><path d="M156 66C153 43 174 34 190 38C189 57 175 72 156 66Z" fill="#a2b697"/><path d="M110 51C89 40 93 16 106 7C120 23 127 37 110 51Z" fill="#638568"/><path d="M83 137H139L131 175H91L83 137Z" fill="#bd8c6d" stroke="#795b48" stroke-width="1.5"/><rect x="79" y="129" width="64" height="11" rx="3" fill="#d2a285" stroke="#795b48" stroke-width="1.5"/><path d="M21 171H199" stroke="#b5c4af" stroke-width="1.5"/><path d="M36 96l5 6m-5 0 5-6m143 21 5 6m-5 0 5-6" stroke="#8ca88a" stroke-width="2" stroke-linecap="round"/></svg></div><button class="primary" id="begin">看看我是哪一派</button><p class="note">15 个生活情境 · 30 种人格 · 约 2–3 分钟 · 无需登录</p><p class="note">趣味测试，不是心理测评或科学养护诊断。</p></section>
+<section id="quiz" class="screen" hidden><div class="tag" id="counter"></div><div class="progress" role="progressbar" aria-label="答题进度" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0"><div class="fill" id="fill"></div></div><h2 id="question" tabindex="-1"></h2><div id="options"></div><div class="actions"><button class="secondary" id="back">上一题</button><button class="primary" id="next" disabled>下一题</button></div><button class="skip" id="skip" type="button">这题不适用，跳过</button><p class="note">选最像平时自己的一个。不适用的题可以跳过。</p></section>
+<section id="tie" class="screen" hidden><div class="tag">最后确认</div><h2 id="tie-question">这些描述里，哪一个最像你？</h2><p class="tie-note">有几种倾向得分相同，再从真实行为中挑最贴近自己的。</p><div id="tie-options"></div><button class="skip" id="tie-skip">不想强行区分，保留并列结果</button><button class="secondary" id="tie-back">返回修改答案</button></section><section id="result" class="screen" hidden><div class="tag">你的养花人格报告</div><article class="card" id="card"><div class="result-icon" id="icon" aria-hidden="true"></div><div class="result-sub">小水的园艺实验室 · 趣味人格</div><h2 class="result-title" id="type"></h2><p class="result-sub" id="subtitle"></p><div class="quote" id="quote"></div><p id="description"></p><div class="section"><h3>植物可能想对你说</h3><p id="plant"></p></div><div class="section"><h3>给你的养花小提示</h3><p id="tip"></p></div><div class="section"><h3>你还表现出的养花倾向</h3><div id="scores"></div><p class="fine">每类人格有两次行为选择机会。数字是被选次数，不是百分比；同分时由追加情境确认。结果是趣味标签，不代表固定性格。</p></div><div class="footer">种花小水 · 每一种养花方式都有自己的故事</div></article><div class="actions"><button class="secondary" id="restart">再测一次</button><button class="primary" id="copy">复制我的结果</button></div><p class="status" id="status" role="status"></p><p class="note">也可以截图保存你的结果卡。答案仅保存在当前页面内，不会上传。</p></section></main>
 <script>
-const TYPES={
- F:{name:'随缘观察派',icon:'🌿',sub:'不必每天发生点什么',quote:'活着就很好，开花算是惊喜。',desc:'你享受和植物相处的松弛感。你更愿意观察它自己的节奏，而不是把每一次变化都变成待处理的问题。你仍然会在植物真正需要帮助时出手。',plant:'谢谢你给我一点自己的时间。不过，也别把我的缺水信号当成安静。',tip:'按植物种类、季节和盆土情况观察需水，留意持续萎蔫、病虫害等信号。少干预不等于不照顾。'},
- R:{name:'园艺研究派',icon:'🔎',sub:'家里没有花园，只有实验室',quote:'我先查一下，这片叶子到底怎么了。',desc:'你喜欢追根究底，愿意记录变化、比较养护条件、寻找解释。种花也是一个不断学习的过程。不过你偶尔可能因为信息太多而不知道该听谁的。',plant:'我知道你很认真，可不可以一次只改一个变量？',tip:'先明确植物品种及现有环境，观察一段时间，再逐项调整。保留照片和记录，比频繁尝试新方法更容易判断原因。'},
- C:{name:'精心照顾派',icon:'🌷',sub:'一片新叶就足够高兴一整天',quote:'它还没说需要，我已经准备好了。',desc:'你对植物的细微变化特别敏感，愿意为它调整位置、研究需求、腾出最舒服的角落。你把照顾当作日常表达喜爱的方式。',plant:'你的好意我都收到了。只是有时候，我需要时间，不需要新安排。',tip:'浇水、施肥和换盆要根据实际需求，不必每天改变养护方案。发现变化时先观察，再决定是否行动。'},
- P:{name:'无限扦插派',icon:'🪴',sub:'每一根枝条都有一个未来',quote:'这枝别扔，我觉得它还能活。',desc:'你特别喜欢植物从一点点长起来的过程。修下来的枝条、发根的小苗、送给朋友的花，都让你获得成就感。你可能更需要空间，而不是更多花盆。',plant:'我还没长大，你已经替我的孩子找好新家了。',tip:'先确认品种适合的繁殖方式，规划空间与后续照顾能力；不必每根枝条都留下。'},
- M:{name:'阳台管理派',icon:'📋',sub:'阳台是一个需要运营的小世界',quote:'今天宣布一项新的阳台管理政策。',desc:'你尤其享受空间布局、花盆搭配和工具归位带来的满足感。植物长得好是一回事，把它们安顿得井井有条又是另一种快乐。',plant:'领导，能不能让我们按自己的生长节奏完成绩效？',tip:'规划以真实光照、温度、通风与植株需求为准；规则服务于植物，而不是让植物配合规则。'}
-};
-const Q=[
- {
-  "q": "一盆花长得慢，但看着很健康。你会？",
-  "a": [
-   [
-    "F",
-    "不急，慢慢长就好。"
-   ],
-   [
-    "R",
-    "想找找为什么长得慢。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "周末在家，花都没什么异常。你更常做什么？",
-  "a": [
-   [
-    "C",
-    "挨盆看看，顺手打理一下。"
-   ],
-   [
-    "F",
-    "坐在旁边喝点东西，看看花。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "朋友免费送你几根枝条，家里花已经不少了。",
-  "a": [
-   [
-    "P",
-    "带回家试试能不能生根。"
-   ],
-   [
-    "F",
-    "婉拒，现有的花就够了。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "买一件园艺用品，你更想买哪个？",
-  "a": [
-   [
-    "M",
-    "能把花盆摆得更整齐的花架。"
-   ],
-   [
-    "R",
-    "能记录温湿度的小仪器。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "你平时在花上花的时间，哪一种更多？",
-  "a": [
-   [
-    "R",
-    "查养护资料、弄懂生长规律。"
-   ],
-   [
-    "C",
-    "摸摸盆土、清理枯叶、照料花草。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "家里花盆大小不一，摆得有些随意。你觉得？",
-  "a": [
-   [
-    "F",
-    "植物长得好就行，不用特意整理。"
-   ],
-   [
-    "M",
-    "想重新排一排，看着舒服些。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "刷到两条园艺视频，你更想点开哪条？",
-  "a": [
-   [
-    "R",
-    "同一种花用不同配土，结果差多少？"
-   ],
-   [
-    "P",
-    "一根小枝条怎样长成满满一盆？"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "有半小时空闲，你更愿意做哪件事？",
-  "a": [
-   [
-    "C",
-    "给已经养着的花仔细打理一下。"
-   ],
-   [
-    "P",
-    "准备个小盒子，试着繁殖几棵苗。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "新买的花已经放在合适的位置。接下来呢？",
-  "a": [
-   [
-    "M",
-    "琢磨它跟周围的花盆搭不搭。"
-   ],
-   [
-    "C",
-    "接下来几天总想去看看它适应得怎样。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- },
- {
-  "q": "家里多出一个光照合适的窗台，你更想把它变成？",
-  "a": [
-   [
-    "P",
-    "一排亲手繁殖的小苗。"
-   ],
-   [
-    "M",
-    "一个高低错落、搭配好看的植物角。"
-   ],
-   [
-    "N",
-    "都差不多／都不太像"
-   ]
-  ]
- }
-];
+const TYPES={"P01":{"name":"监工型","icon":"👀","sub":"每天都要验收一点进度","quote":"昨天没长，今天总该长了吧？","desc":"新芽有没有展开、花苞有没有变大，你总想亲眼确认。养花给了你一份每天都可以打开的小惊喜。","plant":"老板，我真的在长，只是没那么快。","tip":"记录变化就好，不必因为一天没进展而改变养护。","signature":"每天凑近检查新芽有没有变化"},"P02":{"name":"科研型","icon":"🔬","sub":"养花也要搞懂原理","quote":"先别告诉我怎么做，告诉我为什么。","desc":"你享受弄懂光照、根系和土壤背后的规律，遇到问题会先寻找可靠解释。","plant":"你研究得很认真，我也想知道论文结论。","tip":"优先核实品种、环境和资料来源。","signature":"遇到问题先研究原理和资料"},"P03":{"name":"急救型","icon":"🩹","sub":"阳台应急响应中心","quote":"发现异常，马上进入抢救模式。","desc":"看到突然萎蔫或病虫害时，你最在意的是及时判断和处理，常常立刻行动。","plant":"先看看我到底怎么了，再开药好吗？","tip":"先判断原因，避免同时施加多种处理。","signature":"突然出现异常时立刻排查和处理"},"P04":{"name":"收容所型","icon":"🏠","sub":"总能挤出一个位置","quote":"没人要？那我带走吧。","desc":"你舍不得扔掉仍有生机的植物，也难拒绝别人准备丢弃的花。","plant":"谢谢你给我一个地方待着。","tip":"接收前考虑病虫隔离、空间和照护能力。","signature":"别人不养的花也舍不得拒绝"},"P05":{"name":"放养型","icon":"🌿","sub":"能不折腾就不折腾","quote":"长得好就别动它。","desc":"你偏爱低干预的养护方式，植物没有明显问题时，不急着换盆、施肥或修剪。","plant":"这样的安静日子挺好。","tip":"低干预不等于忽略真实的缺水或病害信号。","signature":"健康植物尽量保持原来的养护方式"},"P06":{"name":"收藏型","icon":"🗂️","sub":"总有一个品种还没集齐","quote":"这个颜色我还没有。","desc":"你喜欢辨认不同品种，寻找没见过的花色或叶型，慢慢建立自己的植物收藏。","plant":"我旁边是不是又要多一个亲戚？","tip":"入手前核对环境需求和可用空间。","signature":"特意寻找收藏里缺少的品种"},"P07":{"name":"颜控型","icon":"🎨","sub":"好看就是一种快乐","quote":"这个花盆和它简直绝配。","desc":"你喜欢花色、叶形、花盆和背景的视觉搭配，植物是你布置生活的一部分。","plant":"拍完照记得把我放回合适的位置。","tip":"美观摆放仍要满足光照与通风。","signature":"优先琢磨花色、盆器和画面搭配"},"P08":{"name":"操心型","icon":"😟","sub":"植物还没事，你先担心了","quote":"它今天看起来是不是不太对劲？","desc":"即使没有明确异常，你也容易反复确认植物是不是出了问题。","plant":"我只是换个角度长叶子。","tip":"先确认客观异常，再决定是否行动。","signature":"没有明显异常也忍不住担心"},"P09":{"name":"感情型","icon":"💚","sub":"那棵花不只是那棵花","quote":"这盆我养了很久，不能换。","desc":"你对亲手养大的植物有特别的感情，陪它经历变化本身就是值得珍惜的关系。","plant":"我们都陪彼此长大了。","tip":"珍惜植物，也允许正常的生老病死。","signature":"舍不得陪伴自己很久的那棵花"},"P10":{"name":"实验型","icon":"🧪","sub":"总想亲手试一次","quote":"不试一下，怎么知道行不行？","desc":"你喜欢用自己的植物验证方法，尝试不同配土或养护方案，体验探索的乐趣。","plant":"一次只换一个条件行不行？","tip":"安全小规模试验，尽量保留对照。","signature":"把两盆相似植物拿来做小对照"},"P11":{"name":"规划型","icon":"📝","sub":"还没到春天，春天已经安排好了","quote":"先把接下来要做的事排一排。","desc":"你喜欢提前安排换盆、购买、繁殖等事务，享受有准备的养花节奏。","plant":"计划里也留点自然生长的时间。","tip":"根据实际生长情况灵活调整计划。","signature":"提前列好未来几周的养花安排"},"P12":{"name":"拯救欲型","icon":"🦸","sub":"越难养活越想挑战","quote":"这盆还有救，我想试试看。","desc":"你尤其容易被状态差、无人看好的植物吸引，享受把它们恢复健康的成就感。","plant":"谢谢你，但不是每一盆都能救回来。","tip":"隔离有病虫风险的植物，尊重恢复限度。","signature":"主动挑一棵状态差的花尝试救活"},"P13":{"name":"囤积型","icon":"📦","sub":"园艺库存永远有备无患","quote":"先买着，迟早会用上。","desc":"你喜欢备好盆、土、工具等园艺物资，看到合适的用品容易多留一些。","plant":"仓库是不是比我住的地方还大？","tip":"定期清点库存，避免过期、受潮和重复购买。","signature":"园艺用品没用完也习惯提前囤货"},"P14":{"name":"季节焦虑型","icon":"🌦️","sub":"每天都在关注天气","quote":"今晚降温，我的花怎么办？","desc":"天气、换季和温差特别容易牵动你的注意力，你常在变化来临前反复查看预报。","plant":"先看我这个品种能耐多少度。","tip":"以品种耐受性和实际环境判断是否需要防护。","signature":"换季前反复查天气和温差"},"P15":{"name":"数据型","icon":"📊","sub":"没记录就像没养过","quote":"今天温度、湿度、浇水量都记一下。","desc":"你偏爱数字与记录，愿意用测量值帮助自己观察变化。","plant":"数据之外也看看我的叶子。","tip":"测量结果与实际植株状态一起判断。","signature":"喜欢记温湿度、盆重或生长尺寸"},"P16":{"name":"感觉型","icon":"🤲","sub":"养久了，手一摸就知道","quote":"我摸摸盆土就大概有数了。","desc":"你更依赖长期积累的手感和观察经验，喜欢根据当下状态调整照顾方式。","plant":"你的经验很好，也别忘了核对我的实际需要。","tip":"遇到陌生品种时，经验需要配合可靠资料。","signature":"靠摸土、看叶、掂盆等经验作判断"},"P17":{"name":"完美主义型","icon":"✨","sub":"一点瑕疵都想处理好","quote":"这片叶子怎么偏偏长歪了？","desc":"你追求植株状态和养护细节尽可能理想，容易注意到别人忽略的小瑕疵。","plant":"正常长歪一点也可以吧？","tip":"区分正常变化和真正问题，不必追求无瑕。","signature":"看见小瑕疵就想把细节修到满意"},"P18":{"name":"佛系陪伴型","icon":"☕","sub":"有花在身边就够了","quote":"不一定开花，陪我坐会儿也好。","desc":"你最享受的是植物带来的安静和陪伴，不把生长速度、开花数量当成主要目标。","plant":"今天就一起晒晒太阳吧。","tip":"享受相处，同时保留基本养护习惯。","signature":"最喜欢坐在花旁边放空或喝茶"},"P19":{"name":"繁殖狂型","icon":"🌱","sub":"一盆永远会变成好几盆","quote":"这枝剪了正好拿去扦插。","desc":"你特别享受从枝条、种子或分株培育新生命的过程。每一棵小苗都意味着新的开始。","plant":"我的后代已经排满窗台了吧？","tip":"提前确认繁殖方式和幼苗照护空间。","signature":"总想把一盆植物繁殖成很多盆"},"P20":{"name":"偏心型","icon":"⭐","sub":"阳台也有自己的心头好","quote":"最好的位置当然留给它。","desc":"你有明显的心头好，会更留意它的变化，优先为它安排资源。","plant":"其他花也记得看一眼哦。","tip":"分配光照和照护仍以每种植物的需求为准。","signature":"总是优先照顾自己最喜欢的那盆"},"P21":{"name":"玄学型","icon":"🔮","sub":"养花也有一点仪式感","quote":"换盆之前，先给它打打气。","desc":"你喜欢给养花加入吉日、祝福、小仪式或民间趣谈，让日常多一点想象力。","plant":"祝福我收到了，光照和水也别忘了。","tip":"仪式可以增添乐趣，但不能替代科学养护。","signature":"喜欢对花说话、挑吉日或做小仪式"},"P22":{"name":"搬运工型","icon":"💪","sub":"阳台今天又重新排兵布阵","quote":"太阳走了，我也该搬花了。","desc":"你常根据日照、降雨或温度变化搬动花盆，身体力行地给植物安排环境。","plant":"这已经是我今天第三次换座位了。","tip":"避免无必要的频繁移动，注意搬运安全。","signature":"常跟着太阳、雨水和温度搬花"},"P23":{"name":"拖延型","icon":"⏳","sub":"待办清单比花还会长","quote":"等下个周末一定换盆。","desc":"你常有园艺计划，却因为时间、精力或其他事情把不紧急的任务往后推。","plant":"那个周末究竟是哪一个周末？","tip":"将重要任务拆小，及时处理真正紧急的养护需求。","signature":"明知道该整理或换盆却一直往后推"},"P24":{"name":"冲动型","icon":"🛒","sub":"先带回家，再想放哪儿","quote":"喜欢就买，位置回去再说。","desc":"让你心动的植物往往来得突然，你很容易在现场作出购买决定。","plant":"到家以后，我们住哪儿？","tip":"购买前停一分钟核对空间、预算和需求。","signature":"遇见特别心动的花容易当场买下"},"P25":{"name":"复盘型","icon":"📖","sub":"每一次翻车都要留下经验","quote":"这次到底是哪一步出了问题？","desc":"你喜欢在一段养护结束后回看过程，整理成功和失败经验，让下一次更有把握。","plant":"我的经历还变成了你的经验库。","tip":"记录当时条件，不把单次结果当作普遍规律。","signature":"养护结束后会回看成败、总结原因"},"P26":{"name":"分享型","icon":"🎁","sub":"养花的快乐要分给别人","quote":"这棵小苗送你吧。","desc":"你喜欢送花、交换枝条、分享经验，花草也是你与他人建立联系的方式。","plant":"我要去认识新朋友了。","tip":"分享前确认植物健康，并附上真实的养护注意事项。","signature":"最开心的是把花或经验分享给别人"},"P27":{"name":"怀旧型","icon":"🏡","sub":"植物里藏着旧时光","quote":"这就是小时候家门口那种花。","desc":"熟悉的花香、品种和场景容易唤起你的记忆，你常因为一段往事而喜欢某种植物。","plant":"原来我还替你保管着一段回忆。","tip":"选择适合当下环境的品种，保留属于自己的记忆。","signature":"因为想起老家或童年而特别喜欢某种花"},"P28":{"name":"空间管理型","icon":"📐","sub":"每一寸阳台都有安排","quote":"这里还能不能合理放下一盆？","desc":"你热衷于在有限空间里安排高度、距离、通风和动线，让植物和生活都能舒适共存。","plant":"留个走路的位置吧。","tip":"给植株留出合理间距和生长余地。","signature":"喜欢计算位置、间距和阳台的利用率"},"P29":{"name":"省钱型","icon":"🪙","sub":"快乐不一定要花很多钱","quote":"能用旧花盆，为什么要买新的？","desc":"你享受用较少预算完成园艺需求，善于复用材料、比较价格和控制支出。","plant":"省钱可以，但我的排水也很重要。","tip":"复用材料时注意清洁、排水和安全。","signature":"优先考虑低成本、复用和预算"},"P30":{"name":"季节限定型","icon":"🌸","sub":"每个季节都有自己的主角","quote":"这个时候，就该看这个花。","desc":"你喜欢跟着季节选择当令植物，期待不同时间段的花期与景色。","plant":"过了这个花期，我们下次再见。","tip":"按实际气候和植物习性选择当季品种。","signature":"每到一个季节就特别想养当令花"}};
+const Q=[{"q":"早上走到花旁边，你最常做什么？","a":[["P18","在花旁边坐一会儿，喝杯东西。"],["P07","看看哪个角度好看，拍张照片。"],["P15","看看温湿度，顺手记个数。"],["P01","凑近看新芽，比比昨天长了多少。"]]},{"q":"发现一盆花突然不精神了，你通常先做什么？","a":[["P03","马上检查，看看哪里需要处理。"],["P02","查资料，先弄懂可能的原因。"],["P08","心里不踏实，一天去看好几次。"],["P25","回想这几天做过什么，找出可能的失误。"]]},{"q":"逛花市，什么最容易让你停下来？","a":[["P29","发现价格合适、特别划算的花。"],["P06","看到自己还没有的品种。"],["P12","看到一盆状态不好、也许能救活的花。"],["P24","突然看见一盆特别心动的花。"]]},{"q":"修剪完植物，桌上剩下一堆枝条，你会？","a":[["P26","问问朋友有没有人想要健康枝条。"],["P05","按需要处理掉，植物正常长就行。"],["P19","挑适合的枝条，准备扦插。"],["P04","连不太好的也舍不得丢，先留下。"]]},{"q":"天气预报说明天要变天，你更像哪一种？","a":[["P22","到时候把需要避风避雨的花搬好。"],["P11","提前列好这几天的养护安排。"],["P30","想到这个季节又能看到什么花了。"],["P14","反复查预报，担心温差影响花草。"]]},{"q":"逛园艺用品店，你更容易为什么花时间？","a":[["P13","看肥料、盆土、花盆，合适的就备一点。"],["P10","找没试过的材料，想做个小实验。"],["P28","量一量架子，算算能腾出多少空间。"],["P17","仔细挑选，接口、尺寸、细节都要合意。"]]},{"q":"平时判断一盆花该不该浇水，你更依赖？","a":[["P23","常想着待会儿看看，忙起来又往后拖。"],["P16","摸盆土、掂盆重，凭养久了的经验。"],["P15","记下盆重或测量值，和之前比较。"],["P21","有自己的小口诀或习惯仪式，也会看盆土。"]]},{"q":"朋友问你为什么特别喜欢养花，你更想说？","a":[["P20","我就是特别喜欢其中一两种，怎么看都不腻。"],["P18","不求开花多少，身边有植物就舒服。"],["P09","有几盆花陪了我很久，有感情了。"],["P27","有些花让我想起小时候和老家。"]]},{"q":"周末有一小时空闲，你最想做哪件事？","a":[["P19","给已经生根的小苗分盆。"],["P07","换个搭配，拍几张好看的植物照片。"],["P26","给朋友送棵小苗，顺便聊聊养花。"],["P10","试试一种新配土，拿两盆做对照。"]]},{"q":"新买的植物到家，你通常会做什么？","a":[["P01","每天看看它有没有冒出新叶。"],["P11","安排好接下来几周要做的事。"],["P17","仔细检查叶子、盆器和摆放细节。"],["P22","根据一天的日照，调整它的位置。"]]},{"q":"朋友要清理阳台，把几盆花送人。你最容易因为什么接手？","a":[["P09","其中有一盆是以前一起养过的，舍不得。"],["P04","它们没人要，实在舍不得被丢掉。"],["P12","有一盆快不行了，想试试能不能救回来。"],["P29","正好省下原本计划买花的钱。"]]},{"q":"一盆花度过了最难熬的那段时间，你更可能？","a":[["P21","给它说句吉利话，庆祝一下。"],["P25","记下这次做对和做错的事。"],["P03","继续检查有没有复发迹象，准备必要处理。"],["P08","虽然好转了，还是忍不住担心它。"]]},{"q":"网购园艺东西时，你最常遇到哪种情况？","a":[["P13","家里还有库存，但便宜了又备一些。"],["P24","本来没打算买，看到喜欢的就下单。"],["P30","每到一个花季，就想买对应的当季花。"],["P06","为了找齐某个系列，反复搜不同品种。"]]},{"q":"家里还有一点合适的养花空间，你会怎么利用？","a":[["P28","量一下位置，规划怎么摆更合理。"],["P20","优先留给自己最喜欢的那几盆。"],["P23","说了很久要整理，暂时还没动手。"],["P05","先空着吧，现有植物长得好就行。"]]},{"q":"朋友推荐了一种你没养过的花，你最在意什么？","a":[["P27","它是不是我记忆里曾见过的那种花？"],["P02","它为什么会有这种生长习性？想弄懂。"],["P16","摸摸叶子看看状态，凭经验判断适不适合我。"],["P14","当地换季时能不能安全度过？"]]}];
 function evaluate(answers){
- if(answers.length!==Q.length||answers.some((k,i)=>!Q[i].a.some(a=>a[0]===k)))throw new Error("Invalid answers");
- const counts={F:0,R:0,C:0,P:0,M:0};
- for(const k of answers)if(k!=="N")counts[k]++;
- const answered=answers.filter(k=>k!=="N").length;
+ const counts=Object.fromEntries(Object.keys(TYPES).map(k=>[k,0]));
+ if(answers.length!==Q.length)throw Error("Invalid length");
+ answers.forEach((k,i)=>{if(k==="SKIP")return;if(!Q[i].a.some(a=>a[0]===k))throw Error("Invalid option");counts[k]++});
+ const answered=answers.filter(k=>k!=="SKIP").length;
  const max=Math.max(...Object.values(counts));
- const winners=Object.keys(counts).filter(k=>counts[k]===max);
- return {counts,answered,winners,mode:answered<5?"unclear":winners.length===1?"single":winners.length===2?"dual":"mixed"};
+ const candidates=Object.keys(counts).filter(k=>counts[k]===max);
+ return {counts,answered,candidates};
 }
-let index=0,answers=Array(Q.length).fill(null);const $=id=>document.getElementById(id);function show(id){for(const k of ['start','quiz','result'])$(k).hidden=k!==id;window.scrollTo({top:0,behavior:'instant'});}function render(){const item=Q[index];$('counter').textContent=`第 ${index+1} / ${Q.length} 题`; $('fill').style.width=`${answers.filter(Boolean).length/Q.length*100}%`;document.querySelector('.progress').setAttribute('aria-valuenow',answers.filter(Boolean).length);$('question').textContent=item.q;$('options').replaceChildren();item.a.forEach(([key,txt],i)=>{const b=document.createElement('button');b.className='option';b.type='button';b.setAttribute('aria-pressed',String(answers[index]===key));const label=document.createElement('strong');label.textContent='ABCDE'[i];const span=document.createElement('span');span.textContent=txt;b.append(label,span);b.onclick=()=>{answers[index]=key;render();$('options').children[i].focus({preventScroll:true});};$('options').append(b);});$('next').disabled=!answers[index];$('next').textContent=index===Q.length-1?'查看我的结果':'下一题';$('back').textContent=index===0?'返回首页':'上一题';}function start(){answers=Array(Q.length).fill(null);index=0;show('quiz');render();$('question').focus({preventScroll:true});}
-function profile(){
- const r=evaluate(answers), t=r.winners.map(k=>TYPES[k]);
- if(r.mode==="single")return {...t[0],counts:r.counts};
- if(r.mode==="dual")return {name:"双重养花人格",icon:t.map(x=>x.icon).join(""),sub:t.map(x=>x.name).join(" × "),quote:"两种快乐，不必只选一种。",desc:t.map(x=>x.name+"： "+x.desc).join("\n\n"),plant:"原来我的主人不止一种养花方式。",tip:t.map(x=>x.tip).join("\n\n"),counts:r.counts};
- if(r.mode==="unclear")return {name:"暂未分出倾向",icon:"🌱",sub:"这次没有足够的明确选择",quote:"不必为了测试而勉强选边。",desc:"你有不少题选了中立，这次的答案不足以区分主要倾向。每个人的养花经历不同，结果不需要固定。",plant:"按你自己的节奏来吧。",tip:"如果愿意，可以再试一次；也可以保留这次结果。",counts:r.counts};
- return {name:"混合养花派",icon:"🌱",sub:"并列倾向："+t.map(x=>x.name).join("、"),quote:"养花的乐趣本来就不止一种。",desc:"这次有三种或更多倾向并列，你可能在不同场景享受不同的养花方式。",plant:"每天的你都有一点不一样。",tip:"按实际植物需求安排养护，保留自己喜欢的方式。",counts:r.counts};
-}
-function result(){const t=profile();$('icon').textContent=t.icon;$('icon').style.fontSize=t.icon.length>3?'30px':'42px';$('type').textContent=t.name;$('subtitle').textContent=t.sub;$('quote').textContent=t.quote;$('description').textContent=t.desc;$('description').style.whiteSpace='pre-line';$('plant').textContent=t.plant;$('tip').textContent=t.tip;$('tip').style.whiteSpace='pre-line';$('scores').replaceChildren();Object.entries(t.counts).sort((a,b)=>b[1]-a[1]).forEach(([k,n])=>{const line=document.createElement('div');line.className='scoreline';const name=document.createElement('span');name.textContent=TYPES[k].name;const bar=document.createElement('div');bar.className='bar';const fill=document.createElement('span');fill.style.width=(n/4*100)+'%';bar.append(fill);const num=document.createElement('span');num.textContent=n;line.append(name,bar,num);$('scores').append(line);});$('status').textContent='';show('result');}
-async function copy(){const t=profile();const text=['我的养花人格：'+t.name,t.sub,t.quote,t.desc,'——种花小水｜趣味养花人格测试',location.href].join('\n');try{if(!navigator.clipboard?.writeText)throw Error();await navigator.clipboard.writeText(text);$('status').textContent='已复制结果，可以分享给朋友。';}catch{const box=document.createElement('textarea');box.value=text;box.style.position='fixed';box.style.opacity='0';document.body.append(box);box.select();let ok=false;try{ok=document.execCommand('copy')}catch{}box.remove();$('status').textContent=ok?'已复制结果，可以分享给朋友。':'当前浏览器不允许复制，可以截图保存。';}}
-$('begin').onclick=start;$('back').onclick=()=>{if(index===0){show('start');return;}index--;render();$('question').focus({preventScroll:true});};$('next').onclick=()=>{if(!answers[index])return;if(index===Q.length-1){result();return;}index++;render();$('question').focus({preventScroll:true});};$('restart').onclick=start;$('copy').onclick=copy;
+
+let index=0,answers=Array(Q.length).fill(null),tieState=null,currentResult=null;
+const $=id=>document.getElementById(id);
+function show(id){for(const k of ['start','quiz','tie','result'])$(k).hidden=k!==id;window.scrollTo(0,0);}
+function render(){const item=Q[index];$('counter').textContent='第 '+(index+1)+' / '+Q.length+' 题';const done=answers.filter(Boolean).length;$('fill').style.width=(done/Q.length*100)+'%';document.querySelector('.progress').setAttribute('aria-valuenow',done);$('question').textContent=item.q;$('options').replaceChildren();item.a.forEach(([key,txt],i)=>{const b=document.createElement('button');b.className='option';b.type='button';b.setAttribute('aria-pressed',String(answers[index]===key));const label=document.createElement('strong');label.textContent='ABCD'[i];const span=document.createElement('span');span.textContent=txt;b.append(label,span);b.onclick=()=>{answers[index]=key;render();$('options').children[i].focus({preventScroll:true});};$('options').append(b);});$('next').disabled=!answers[index];$('next').textContent=index===Q.length-1?'查看我的结果':'下一题';$('back').textContent=index===0?'返回首页':'上一题';$('skip').textContent=answers[index]==='SKIP'?'已跳过，继续':'这题不适用，跳过';}
+function start(){answers=Array(Q.length).fill(null);index=0;tieState=null;currentResult=null;show('quiz');render();$('question').focus({preventScroll:true});}
+function advance(){if(index===Q.length-1){finish();return;}index++;render();window.scrollTo(0,0);$('question').focus({preventScroll:true});}
+function finish(){const r=evaluate(answers);if(r.answered<8){display(r,null,'insufficient');return;}if(r.candidates.length===1){display(r,r.candidates[0],'single');return;}tieState={r,remaining:r.candidates.slice(),winners:[]};show('tie');renderTie();}
+function renderTie(){const st=tieState;const batch=st.remaining.splice(0,4);$('tie-options').replaceChildren();$('tie-question').textContent=st.winners.length===0?'这些描述里，哪一个最像你？':'再选一个最贴近你的描述';for(const k of batch){const b=document.createElement('button');b.type='button';b.className='option';b.textContent=TYPES[k].signature;b.onclick=()=>{st.winners.push(k);if(st.remaining.length>1){renderTie();}else{if(st.remaining.length===1)st.winners.push(st.remaining.shift());if(st.winners.length===1){display(st.r,st.winners[0],'confirmed');}else{st.remaining=st.winners;st.winners=[];renderTie();}}};$('tie-options').append(b);}}
+function display(r,k,mode){let t;if(mode==='insufficient'){t={name:'暂未分出人格',icon:'🌱',sub:'明确作答的情境不足',quote:'不必勉强选择。',desc:'这次跳过了不少题，暂时没有足够信息来给出人格标签。',plant:'按你自己的节奏来吧。',tip:'如果愿意，可以返回尝试更多情境。'};}else if(k){t=TYPES[k];t={...t,sub:k+' · '+t.sub+(mode==='confirmed'?' · 同分后自选确认':'')};}else{t={name:'多重养花人格',icon:'🌿',sub:r.candidates.map(x=>TYPES[x].name).join(' / '),quote:'养花的乐趣，不止一种。',desc:'这次有多种人格得分相同，你可以保留这些倾向，不必强行归为某一类。',plant:'原来你有这么多面。',tip:'结合植物的真实需求照顾它们，也享受属于自己的养花方式。'};}currentResult=t;$('icon').textContent=t.icon;$('type').textContent=t.name;$('subtitle').textContent=t.sub;$('quote').textContent=t.quote;$('description').textContent=t.desc;$('plant').textContent=t.plant;$('tip').textContent=t.tip;$('scores').replaceChildren();const positive=Object.entries(r.counts).filter(([a,n])=>n>0&&a!==k).sort((a,b)=>b[1]-a[1]);for(const [a,n] of positive.slice(0,6)){const line=document.createElement('div');line.className='scoreline';const name=document.createElement('span');name.textContent=TYPES[a].name;const bar=document.createElement('div');bar.className='bar';const fill=document.createElement('span');fill.style.width=(n/2*100)+'%';bar.append(fill);const num=document.createElement('span');num.textContent=n;line.append(name,bar,num);$('scores').append(line);}if(!positive.length)$('scores').textContent='暂无其他明确倾向';$('status').textContent='';show('result');}
+async function copy(){const t=currentResult;const txt=['我的养花人格：'+t.name,t.sub,t.quote,t.desc,'——种花小水｜养花人格图鉴',location.href].join('\n');try{if(!navigator.clipboard?.writeText)throw Error();await navigator.clipboard.writeText(txt);$('status').textContent='已复制结果，可以分享给朋友。';}catch{const box=document.createElement('textarea');box.value=txt;box.style.position='fixed';box.style.opacity='0';document.body.append(box);box.select();let ok=false;try{ok=document.execCommand('copy')}catch{}box.remove();$('status').textContent=ok?'已复制结果，可以分享给朋友。':'当前浏览器不允许复制，可以截图保存。';}}
+$('begin').onclick=start;$('back').onclick=()=>{if(index===0){show('start');return;}index--;render();window.scrollTo(0,0);};$('next').onclick=()=>{if(answers[index])advance();};$('skip').onclick=()=>{answers[index]='SKIP';advance();};$('tie-back').onclick=()=>{index=Q.length-1;show('quiz');render();};$('tie-skip').onclick=()=>display(tieState.r,null,'mixed');$('restart').onclick=start;$('copy').onclick=copy;
 </script></body></html>
